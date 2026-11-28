@@ -1,5 +1,9 @@
 ## Hi there 👋
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gh.crafter.run/elias-spitzhofer?theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gh.crafter.run/elias-spitzhofer?theme=light" />
+  <img alt="elias-spitzhofer's GitHub profile" src="https://gh.crafter.run/elias-spitzhofer?theme=dark" />
+</picture>
 <!--
 **elias-spitzhofer/Elias-spitzhofer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
