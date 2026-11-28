@@ -23,4 +23,6 @@ Here are some ideas to get you started:
 ---
 [![](https://komarev.com/ghpvc/?username=eliasspitzhofer-blip&icon=0&color=0)](https://visitcount.itsvg.in)
 
+![3D Contributions](./profile-3d-contrib/profile-customize.svg)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
