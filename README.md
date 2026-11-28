@@ -1,6 +1,6 @@
 ## Hi, I'm Elias
 
-Medical Engineering student at **JKU Linz, Austria** — building at the intersection of medicine and software.
+🎓Medical Engineering student at **JKU Linz, Austria** — building at the intersection of medicine and software.
 
 - **Currently:** building my own ECG device
 - **Interested in:** medical technology & health-tech projects
