@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-🎓 Medical Engineering student @ JKU Linz, Austria<br>🔭 I'm currently working on building my own ECG device<br>👯 I'm looking to collaborate on medical technology and health-tech projects<br>🤝 I'm looking for help with biosignal processing and electronics<br>🌱 I'm currently learning web development and signal analysis<br>💬 Ask me about Java, ECG basics or Medical Engineering
+🎓 Medical Engineering student @ JKU Linz, Austria<br>🔭 I'm currently working on building my own ECG device<br>👯 I'm looking to collaborate on medical technology and health-tech projects<br>🤝 I'm looking for help with biosignal processing and electronics<br>🌱 I'm currently learning web development and signal analysis<br>
 
 
 # 💻 Tech Stack:
